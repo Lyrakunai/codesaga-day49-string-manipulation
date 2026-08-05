@@ -3,11 +3,11 @@
 
 ## 📚 Topics Covered
 - Escape Characters
-  - \n
-  - \t
-  - \\
-  - \"
-  - \'
+- \n
+- \t
+- \\
+- \"
+- \'
 - Whitespace
 - strip()
 - lstrip()
